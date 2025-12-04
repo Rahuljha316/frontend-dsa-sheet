@@ -10,9 +10,10 @@ const Navbar = ({setIsLogged}) => {
   };
   return (
     <nav  className='navbar'>
-      <Link to="/topics">Topics</Link>
-      <Link to="/progress">Progress</Link>
+      
       <Link to="/profile">Profile</Link>
+      <Link to="/topics">Topics</Link>
+
       <button onClick={handleLogout} >Logout</button>
     </nav>
   )

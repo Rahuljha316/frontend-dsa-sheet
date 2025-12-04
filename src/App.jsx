@@ -8,7 +8,7 @@ import Navbar from './components/Navbar'
 import Profile from './pages/Profile'
 import Topics from './pages/Topics'
 import LoginBtns from './components/LoginBtns'
-import Progress from './pages/Progress'
+import ProtectedRoute from './components/ProtectedRoutes'
 
 function App() {
   const [isLogged, setIsLogged] = useState(!!localStorage.getItem('token'))
@@ -22,9 +22,9 @@ function App() {
 
         }
         <Routes>
-            <Route path='/profile' element={<Profile />} />
-            <Route path='/topics' element={<Topics />} />
-            <Route path='/progress' element={<Progress />} />
+            <Route path='/profile' element={<ProtectedRoute><Profile /></ProtectedRoute>} />
+            <Route path='/topics' element={<ProtectedRoute><Topics /></ProtectedRoute>} />
+            
         </Routes>
     
     </BrowserRouter>

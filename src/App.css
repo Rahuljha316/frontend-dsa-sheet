@@ -73,3 +73,28 @@
   background-color: blue;
   color: white;
 }
+
+.category-accordion {
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 18px;
+  background-color: #007bff;
+  /* Bright Blue */
+  transition: background-color 0.2s;
+}
+
+.category-header:hover {
+  background-color: #0056b3;
+}
